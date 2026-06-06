@@ -1,0 +1,14 @@
+# Ignore dataset images
+dataset/with_mask/
+dataset/without_mask/
+dataset/.ipynb_checkpoints/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore Anaconda projects
+anaconda_projects/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
